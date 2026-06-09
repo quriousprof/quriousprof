@@ -1,13 +1,13 @@
-# soham ghugare / quriousprof
+# Soham Ghugare / QuriousProf
 
-> spellcaster of segfaults · alchemist of APIs · time-traveler stuck in your `git log`
+> Spellcaster of Segfaults · Alchemist of APIs · Time-Traveler Stuck in Your `git log`
 
 **Founder & CEO of [Intrico](https://intrico.dev)** — building infrastructure for the quantum-classical computing stack.
 Quantum technologist, serial hackathon champion, and compulsive systems builder from India.
 
 ---
 
-## what i'm up to
+## What I'm Up To
 
 - ⚛️ Building **Intrico** — quantum-classical compute infrastructure
 - 🏆 **20+ hackathon wins** globally, **$38k+** in prize winnings (ETH Denver, Bitcoin Hackathon, Rootstock, Hack4India, Hackmos '24 Dubai...)
@@ -17,7 +17,7 @@ Quantum technologist, serial hackathon champion, and compulsive systems builder 
 
 ---
 
-## tools & potions
+## Tools & Potions
 
 **Systems & Low-level**
 
@@ -47,7 +47,7 @@ Quantum technologist, serial hackathon champion, and compulsive systems builder 
 
 ---
 
-## metrics
+## Metrics
 
 <a href="https://github.com/quriousprof">
   <img src="https://streak-stats.demolab.com?user=quriousprof&theme=dark&hide_border=true&background=07080A&stroke=00E5FF&ring=7C3AED&fire=00E5FF&currStreakNum=E8ECF1&sideNums=E8ECF1&currStreakLabel=00E5FF&sideLabels=rgba(232,236,241,0.4)&dates=rgba(232,236,241,0.3)" alt="GitHub Streak" />
@@ -57,4 +57,4 @@ Quantum technologist, serial hackathon champion, and compulsive systems builder 
 
 ---
 
-> *if you're building crazy tech, reinventing how we compute, or just want to wire up a BLE-controlled espresso machine — i'm in.*
+> *If you're building crazy tech, reinventing how we compute, or just want to wire up a BLE-controlled espresso machine — I'm in.*
