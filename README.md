@@ -1,4 +1,4 @@
-# Soham Ghugare / QuriousProf
+# Soham Ghugare / quriousprof
 
 > Spellcaster of Segfaults · Alchemist of APIs · Time-Traveler Stuck in Your `git log`
 
