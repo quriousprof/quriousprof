@@ -2,7 +2,7 @@
 
 > Spellcaster of Segfaults · Alchemist of APIs · Time-Traveler Stuck in Your `git log`
 
-**Founder & CEO of [Intrico](https://intrico.dev)** — building infrastructure for the quantum-classical computing stack.
+Building infrastructure for the quantum-classical computing stack.
 Quantum technologist, serial hackathon champion, and compulsive systems builder from India.
 
 ---
